@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "WorkTime Companion",
+  "version": "1.0",
+  "permissions": ["tabs", "identity", "identity.email", "storage"],
+  "host_permissions": ["http://127.0.0.1:54321/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,5 @@
+rumps
+requests
+python-dotenv
+pyobjc-framework-Cocoa
+pyobjc-framework-Quartz
